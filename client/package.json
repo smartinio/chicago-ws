@@ -21,7 +21,7 @@
     "@types/canvas-confetti": "^1.6.4",
     "@types/emoji-js": "^3.5.2",
     "@vitejs/plugin-vue": "^5.0.0",
-    "sass": "^1.71.1",
+    "sass": "^2.0.0",
     "typescript": "^5.2.2",
     "vite": "^5.0.0",
     "vue-tsc": "^2.0.0"
